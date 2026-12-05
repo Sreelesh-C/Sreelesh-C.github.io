@@ -18,8 +18,8 @@ export const profile = {
 
   // Two short paragraphs, shown side by side on wide screens.
   about: [
-    "Sreelesh is an AI/ML engineer and a 2026 graduate in Artificial Intelligence & Data Science from MES College of Engineering, Kuttipuram. His work centres on large language models — building retrieval-augmented generation pipelines, AI agents, and fine-tuned models that turn raw information into useful answers.",
-    "Alongside his engineering work, he designs intelligent automation for businesses with Microsoft Power Automate and Copilot Studio, connecting tools like Databricks to remove repetitive work end to end. He enjoys hackathons, has placed in two, and is most at home where research ideas meet real, shipped products.",
+    "I'm an AI/ML engineer and a 2026 graduate in Artificial Intelligence & Data Science from MES College of Engineering, Kuttipuram. I work mainly with large language models — building RAG pipelines and AI agents, and fine-tuning models with tools like LangChain, LangGraph and Unsloth.",
+    "As a freelancer, I build business automation with Microsoft Power Automate and Copilot Studio — for example, connecting Databricks to turn Excel data into automated HTML reports. I also love hackathons, and I've won 2nd and 3rd prizes in two of them.",
   ],
   languages: "English (fluent) · Malayalam (native) · Hindi (conversational)",
 
@@ -37,7 +37,7 @@ export const profile = {
   experience: [
     {
       role: "Power Automate Developer",
-      org: "Independent Freelance",
+      org: "Freelancer",
       place: "Remote",
       period: "Jan 2026 – Present",
       points: [
