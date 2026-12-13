@@ -12,7 +12,7 @@ export const profile = {
 
   // Put your headshot in /public/photo.jpg, then set this to "/photo.jpg".
   // While it's empty, a glass circle with your initials is shown instead.
-  photo: "/photo.jpg",
+  photo: "/photo-cutout.png",
 
   resume: "/resume.pdf",
 

@@ -20,14 +20,14 @@ export function Hero() {
       <div className="container">
         <Reveal>
           <div className="hero-card glass">
-            <div className="portrait glass">
+            <div className="photo-band">
               {profile.photo ? (
                 <img src={profile.photo} alt={`Portrait of ${profile.name}`} />
               ) : (
                 <div className="initials" aria-label={profile.name}>{profile.initials}</div>
               )}
             </div>
-            <div>
+            <div className="hero-text">
               <span className="badge glass">
                 <span className="dot" />
                 {profile.status}
