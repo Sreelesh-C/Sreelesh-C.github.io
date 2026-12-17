@@ -62,7 +62,7 @@ export function About() {
   return (
     <section className="section" id="about">
       <div className="container">
-        <Heading eyebrow="About" title="Building with language models." />
+        <Heading eyebrow="About" title="Building practical AI." />
         <Reveal>
           <div className="about-card glass">
             <div className="about-cols">
@@ -202,7 +202,7 @@ export function Contact() {
           <div className="contact-card glass">
             <div>
               <p className="lead">
-                I'm looking for AI/ML engineering roles in the UAE. Whether it's an opportunity or a question about my work,
+                I'm looking for entry-level AI/ML engineering roles in the UAE, and I'm also open to data scientist and data analyst roles. Whether it's an opportunity or a question about my work,
                 I'd love to hear from you.
               </p>
               <div className="contact-links">

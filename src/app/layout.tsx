@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 const description =
-  "Sreelesh C — AI/ML Engineer specialising in LLMs, RAG pipelines, AI agents and intelligent automation. Open to AI/ML roles in the UAE.";
+  "Sreelesh C — entry-level AI/ML Engineer working with Python, computer vision, LLM applications and generative AI. Open to AI/ML, data science and data analyst roles in the UAE.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sreelesh-c.github.io"),

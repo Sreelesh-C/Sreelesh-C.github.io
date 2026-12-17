@@ -7,8 +7,8 @@ export const profile = {
   name: "Sreelesh C",
   initials: "SC",
   title: "AI / ML Engineer",
-  focus: "LLMs · RAG · AI Agents · Automation",
-  status: "Open to AI/ML roles · Based in UAE",
+  focus: "Python · Computer Vision · LLM Applications · Generative AI",
+  status: "Entry-level · Immediate joiner · Dubai, UAE",
 
   // Put your headshot in /public/photo.jpg, then set this to "/photo.jpg".
   // While it's empty, a glass circle with your initials is shown instead.
@@ -18,8 +18,8 @@ export const profile = {
 
   // Two short paragraphs, shown side by side on wide screens.
   about: [
-    "I'm an AI/ML engineer and a 2026 graduate in Artificial Intelligence & Data Science from MES College of Engineering, Kuttipuram. I work mainly with large language models — building RAG pipelines and AI agents, and fine-tuning models with tools like LangChain, LangGraph and Unsloth.",
-    "As a freelancer, I build business automation with Microsoft Power Automate and Copilot Studio — for example, connecting Databricks to turn Excel data into automated HTML reports. I also love hackathons, and I've won 2nd and 3rd prizes in two of them.",
+    "I'm an entry-level AI/ML engineer with a B.Tech in Artificial Intelligence and Data Science (2026) from MES College of Engineering, Kuttipuram. I've trained custom YOLO models for object detection, and built the React frontend of a career guidance platform that uses Llama and Gemini.",
+    "As a freelancer, I build Microsoft Power Automate workflows connected to Databricks that process Excel data and produce automated HTML reports. I work in Python, NumPy and Pandas, and I'm open to AI/ML engineering, data science and data analyst roles across the UAE.",
   ],
   languages: "English (fluent) · Malayalam (native) · Hindi (conversational)",
 
@@ -37,24 +37,23 @@ export const profile = {
   experience: [
     {
       role: "Power Automate Developer",
-      org: "Freelancer",
+      org: "Freelance",
       place: "Remote",
       period: "Jan 2026 – Present",
       points: [
-        "Analyse business requirements with senior professionals and design intelligent automation workflows for process optimisation.",
-        "Build event-driven Power Automate flows with conditional logic and multi-step business processes.",
-        "Integrate flows with Databricks to process Excel data and generate HTML visual reports, automating end-to-end reporting.",
-        "Embed AI-driven decision-making inside flows to improve information processing across platforms.",
+        "Develop Power Automate workflows using triggers and conditional logic to automate multi-step processes within a client's HR and payroll management system.",
+        "Integrate workflows with Databricks to process Excel data and generate automated HTML reports.",
+        "Build automation solutions to streamline recurring data processing and reporting tasks.",
       ],
     },
     {
-      role: "GenAI Content Creator",
+      role: "AI Content Creator",
       org: "HealthwithATP",
-      place: "Calicut, Kerala · Hybrid",
+      place: "Calicut, Kerala, India",
       period: "Jun 2026 – Sep 2026",
       points: [
-        "Created AI-generated content and supported video editing for health and wellness media.",
-        "Used generative AI tools to cut turnaround time for digital assets.",
+        "Produced 90+ videos and 20+ posters and motion graphics using generative AI tools for content scripts, visuals and voiceovers.",
+        "Contributed to growing the Instagram page from 150 to over 4,000 followers through AI-assisted content creation.",
       ],
     },
   ],
@@ -62,43 +61,44 @@ export const profile = {
   projects: [
     {
       name: "GUIDO",
-      subtitle: "AI-powered career guidance",
-      tag: "Main Project",
+      subtitle: "AI career guidance platform · Role: Frontend Developer",
+      tag: "Final-Year Team Project",
       period: "2025 – 2026",
       summary:
-        "A conversational AI voice assistant for personalised career guidance, with interview analysis that gives posture and response feedback, and CV-based job matching.",
-      tech: ["Conversational AI", "MediaPipe", "Groq LLM", "PDF analysis"],
-      link: "https://github.com/Sreelesh-C",
+        "Built the React frontend of an AI career guidance platform, connected to a Django REST Framework backend. Features include an AI interview coach with posture tracking and answer scoring, resume-based job matching, job insights from live listings and a bilingual voice career assistant.",
+      tech: ["React", "Vite", "Tailwind CSS", "Framer Motion", "Llama 3.1 / 3.3 70B (Groq)", "Gemini 1.5 Flash", "MediaPipe", "Django REST"],
+      link: "https://github.com/Sreelesh-C/GUIDO",
     },
     {
       name: "Automated Attendance System",
-      subtitle: "Real-time vision-based attendance",
-      tag: "Mini Project",
+      subtitle: "Vision-based attendance · Role: Frontend & YOLO Model Training",
+      tag: "Team Mini Project",
       period: "2024 – 2025",
       summary:
-        "Detects faces, ID cards and uniforms in real time and sends attendance alerts to parents over Telegram. Reached 69.5% detection accuracy, with camera resolution identified as the next improvement.",
-      tech: ["OpenCV", "YOLO", "Telegram API", "Python"],
+        "Trained a custom YOLO model to detect student ID cards and straps, and combined it with OpenCV LBPH face recognition to help prevent proxy attendance. Reached 69.5% detection accuracy on live webcam input, with low webcam resolution identified as the main source of errors. PyQt5 desktop app with SQLite records and Telegram photo alerts to parents.",
+      tech: ["YOLO (Ultralytics)", "OpenCV", "LBPH", "PyQt5", "SQLite", "Telegram API", "Python"],
       link: "https://github.com/Sreelesh-C",
     },
     {
       name: "Smart Traffic Monitoring",
-      subtitle: "Live incident reporting app",
+      subtitle: "Live incident reporting app · Pitched the idea, frontend",
       tag: "Hackathon",
       period: "2025",
       summary:
-        "A mobile app where the public reports accidents, potholes and emergency vehicle movement, shown on a live-updating map.",
+        "A mobile app where the public reports accidents, potholes and emergency vehicles, shown on a live map.",
       tech: ["Flutter", "Dart", "Live maps"],
       link: "https://github.com/Sreelesh-C",
     },
   ],
 
   skills: [
-    { group: "LLM & GenAI", items: ["LangChain", "LlamaIndex", "LangGraph", "AutoGen", "Ollama", "vLLM", "Unsloth"] },
-    { group: "RAG & Vector DBs", items: ["RAG pipelines", "Milvus", "Neo4j", "GraphRAG"] },
-    { group: "Automation & Agents", items: ["Power Automate", "Copilot Studio", "AI agents"] },
-    { group: "Languages & Libraries", items: ["Python", "PyTorch", "NumPy", "Pandas"] },
-    { group: "Machine Learning", items: ["Neural networks", "Transformers", "Attention", "Supervised / Unsupervised"] },
-    { group: "Deployment & Tools", items: ["FastAPI", "Docker", "Git", "GitHub", "Databricks", "Power Platform"] },
+    { group: "Programming & Data", items: ["Python", "NumPy", "Pandas", "Git", "GitHub"] },
+    { group: "Machine Learning", items: ["Machine Learning", "Deep Learning", "Neural Networks", "NLP", "Computer Vision"] },
+    { group: "Computer Vision", items: ["YOLO (Ultralytics)", "OpenCV", "LBPH Face Recognition", "MediaPipe FaceLandmarker"] },
+    { group: "AI & Generative AI", items: ["Llama 3.1 / 3.3", "Google Gemini API", "Groq API", "Prompt Engineering", "Microsoft Copilot Studio"] },
+    { group: "Data Analysis & Reporting", items: ["Pandas", "Excel Data Processing", "Databricks", "Automated HTML Reporting"] },
+    { group: "Automation", items: ["Microsoft Power Automate", "Power Platform", "Microsoft Copilot Studio"] },
+    { group: "Application Development", items: ["React", "Vite", "Tailwind CSS", "Django REST Framework", "PyQt5", "SQLite", "Flutter (Basic)"] },
   ],
 
   education: {
@@ -110,10 +110,9 @@ export const profile = {
 
   certifications: [
     {
-      name: "LLM Engineering & GenAI Masterclass",
-      by: "GrowAI",
-      year: "2026",
-      note: "9 modules: LLM orchestration, RAG, agents, fine-tuning and deployment, with a capstone project.",
+      name: "AI Fluency: Framework and Foundations",
+      by: "Anthropic",
+      year: "Dec 2026",
     },
     {
       name: "Python for Data Science",
@@ -128,10 +127,10 @@ export const profile = {
       name: "2nd Prize — MATRIX Hackathon",
       by: "CSE Department, MES College of Engineering",
       year: "Dec 2025",
-      note: "30-hour competitive hackathon.",
+      note: "30-hour hackathon. Pitched the project idea and contributed to frontend development.",
     },
     {
-      name: "3rd Prize — KOTEC H Tech Fest Hackathon",
+      name: "3rd Prize — KOTECH Tech Fest Hackathon",
       by: "Qismat Foundation & Kottakkal Municipality",
       year: "Jul 2025",
       note: "Civic technology hackathon.",
